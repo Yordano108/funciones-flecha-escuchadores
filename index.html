@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="./img/icons8-arrow-right-64.png" type="image/x-icon">
+    <title>Funciones Flecha y Escuchadores</title>
+    <style type="text/tailwindcss">
+        @import "tailwindcss";
+
+    li {
+    @apply flex items-center gap-3 text-white text-base border-b  border-white/50 pb-1 transition-all cursor-pointer;
+    }
+
+    li:hover {
+    @apply text-[#dac8b1] translate-x-2;
+    }
+    @theme {
+            --font-sans: "Elms Sans", system-ui, sans-serif;
+        } 
+    </style>
+
+
+</head>
+
+<body
+    class="bg-gradient-to-tl from-[#3d2e20] via-[#a9927d] to-[#9c9c9c] min-h-screen p-4 md:p-8 flex items-center justify-center">
+    <div class="w-full max-w-[90vw] md:max-w-xl ">
+        <div class="bg-[#3d2e20]/70 rounded-3xl hover:scale-105 transition-all border-2 border-white/20 shadow-xl">
+            <h2 class="text-white font-black text-xl mb-6 p-6 flex justify-center items-center uppercase">
+                Condicionales con Funciones Flecha y Escuchadores
+            </h2>
+            <nav class="px-6 pb-8">
+                <ul class="space-y-3">
+                    <li><span class="ml-3 text-[#9c9c9c]">›</span><a
+                            href="./html/conversor-de-números-a-letras.html">Conversor
+                            de números a letras</a></li>
+                    <li><span class="ml-3 text-[#9c9c9c]">›</span><a
+                            href="./html/determinar-número-mayor.html">Determinar
+                            número
+                            mayor</a></li>
+                    <li><span class="ml-3 text-[#9c9c9c]">›</span><a href="./html/frio-tibio-caliente.html">Frío, Tibio
+                            o
+                            Caliente</a></li>
+                    <li><span class="ml-3 text-[#9c9c9c]">›</span><a href="./html/multiplos.html">Múltiplos</a></li>
+                    <li><span class="ml-3 text-[#9c9c9c]">›</span><a href="./html/nivel-experiencia.html">Nivel de
+                            Experiencia</a></li>
+                    <li><span class="ml-3 text-[#9c9c9c]">›</span><a href="./html/operacion-seleccionada.html">Operación
+                            Seleccionada</a></li>
+                    <li><span class="ml-3 text-[#9c9c9c]">›</span><a href="./html/palabras-bonitas.html">Palabras
+                            Bonitas</a>
+                    </li>
+                    <li><span class="ml-3 text-[#9c9c9c]">›</span><a href="./html/piedra-papel-tijera.html">Piedra,
+                            Papel o
+                            Tijera</a></li>
+                    <li class="mb-5"><span class="ml-3 text-[#9c9c9c]">›</span><a
+                            href="./html/restaurante.html">Restaurante</a></li>
+                </ul>
+            </nav>
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+</body>
+
+</html>

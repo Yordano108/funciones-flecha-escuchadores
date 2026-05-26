@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="../img/blue-thermometer-and-heat-16549.svg" type="image/x-icon">
+    <title>Frío | Tibio | Caliente</title>
+    <style type="text/tailwindcss">
+        @import "tailwindcss";
+        @theme { --font-sans: "Elms Sans", system-ui, sans-serif; }
+        body { transition: background 0.8s ease-in-out; }
+    </style>
+</head>
+
+<body id="cuerpo"
+    class="bg-gradient-to-tl from-[#3d2e20] via-[#a9927d] to-[#9c9c9c] flex items-center justify-center min-h-screen p-4">
+
+    <div
+        class="bg-[#3d2e20]/70 border-2 border-white/20 p-10 rounded-3xl w-full max-w-md shadow-2xl text-center backdrop-blur-md hover:scale-105 transition-all">
+        <h1 class="text-3xl font-black text-white mb-8 tracking-tighter uppercase">Adivina el número</h1>
+
+        <div class="space-y-6">
+            <input type="number" id="numero-usuario"
+                class="w-full p-4 rounded-xl border-2 border-white/20 bg-white/10 text-white text-center text-4xl focus:outline-none focus:ring-2 focus:ring-[#a9927d]"
+                placeholder="000">
+
+            <button id="btn-adivinar"
+                class="w-full bg-[#a9927d] hover:bg-[#8e7a68] text-white font-black py-4 rounded-xl transition-all active:scale-95 uppercase tracking-widest text-sm shadow-lg">
+                Comprobar
+            </button>
+        </div>
+
+        <div id="resultado"
+            class="mt-8 p-6 rounded-xl border-2 border-white/20 bg-white/10 min-h-[100px] flex items-center justify-center shadow-inner">
+            <p id="mensaje" class="text-white font-bold text-lg">🔮</p>
+        </div>
+
+        <div class="mt-4">
+            <p class="text-white/60 text-xs font-bold uppercase tracking-widest">
+                Intentos realizados: <span id="contador-vistas" class="text-[#a9927d] text-lg">0</span>
+            </p>
+        </div>
+
+        <button onclick="location.reload()"
+            class="mt-8 text-white/40 text-[10px] font-black uppercase tracking-widest hover:text-white transition-colors">
+            ↻ Reiniciar Sistema
+        </button>
+
+        <a href="../index.html"
+            class="mt-4 text-white/40 text-[10px] font-black uppercase tracking-widest hover:text-white transition-colors block">
+            ← Volver al Índice
+        </a>
+    </div>
+
+    <script src="../frio-tibio-caliente.js"></script>
+</body>
+
+</html>

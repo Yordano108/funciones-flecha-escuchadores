@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Palabras Bonitas</title>
+    <link rel="shortcut icon" href="../img/icons8-abc-48.png" type="image/x-icon">
+    <style type="text/tailwindcss">
+        @import "tailwindcss"; 
+        @theme { --font-sans: "Elms Sans", system-ui, sans-serif; }
+    </style>
+</head>
+
+<body
+    class="bg-gradient-to-tl from-[#3d2e20] via-[#a9927d] to-[#9c9c9c] flex items-center justify-center min-h-screen p-4">
+    <div class="flex flex-col items-center space-y-7 w-full max-w-xl">
+
+        <div
+            class="bg-[#3d2e20]/70 border-2 border-white/20 backdrop-blur-md p-8 rounded-3xl w-full shadow-2xl text-white">
+            <h2 class="text-lg font-medium text-white/90 text-center leading-relaxed">Los estudios lingüísticos modernos
+                dicen que
+                las
+                palabras más bonitas son aquellas que contienen <span class="text-[#a9927d] font-bold">9 letras</span> y
+                empiezan por <span class="text-[#a9927d] font-bold">H</span>, o contienen <span
+                    class="text-[#a9927d] font-bold">5 letras</span> y empiezan por <span
+                    class="text-[#a9927d] font-bold">P</span>.
+                <br><span class="text-xs italic opacity-50 uppercase tracking-tighter mt-4 block">(Supuestamente)</span>
+            </h2>
+        </div>
+
+        <div
+            class="bg-[#3d2e20]/70 border-2 border-white/20 backdrop-blur-md p-8 rounded-3xl w-full max-w-md shadow-2xl hover:scale-105 transition-all">
+            <h2 class="text-2xl font-black text-white mb-6 text-center uppercase tracking-wider">¿Es tu palabra bonita?
+            </h2>
+
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-sm text-white/80 font-medium">Introduce una palabra</label>
+                    <input type="text" id="palabra"
+                        class="w-full mt-1 p-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder:text-white/30 focus:outline-none focus:ring-2 focus:ring-[#a9927d]"
+                        placeholder="Ej: Horizonte o Piano">
+                </div>
+
+                <button id="btn-analizar"
+                    class="w-full bg-[#a9927d] hover:bg-[#8e7a68] text-white font-black py-3 rounded-xl transition-all active:scale-95 shadow-lg uppercase tracking-widest text-sm">
+                    Analizar palabra
+                </button>
+            </div>
+
+            <div class="mt-6 p-4 rounded-xl bg-white/10 border border-white/20 shadow-inner">
+                <p id="resultado" class="text-white font-bold text-center text-lg"></p>
+            </div>
+
+            <a href="../index.html"
+                class="mt-8 text-white/40 text-[10px] font-black uppercase tracking-widest hover:text-white transition-colors block text-center">
+                ← Volver al Índice
+            </a>
+        </div>
+    </div>
+
+    <script src="../palabras-bonitas.js"></script>
+</body>
+
+</html>
